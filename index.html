@@ -279,6 +279,11 @@
                 <option value="gourmet">Gourmet</option>
                 <option value="doce-fino">Doces Finos</option>
                 <option value="palha-italiana">Palha Italiana</option>
+                <option value="trufas">Trufas</option>
+                <option value="brownie">Brownies</option>
+                <option value="bemcasado">Bem Casado</option>
+                
+                
             </select>
         </div>
 
@@ -418,7 +423,7 @@
                 <div class="card-content">
                     <h3>Doce Fino</h3>
                     <p>Rafaello</p>
-                    <div class="price">R$ 3.00</div>
+                    <div class="price">R$ 2.00</div>
                     <div class="quantity-control">
                         <button onclick="changeQty(this,-1)">-</button>
                         <span>1</span>
@@ -434,7 +439,7 @@
                 <div class="card-content">
                     <h3>Doce Fino</h3>
                     <p>Maracujá</p>
-                    <div class="price">R$ 3.00</div>
+                    <div class="price">R$ 2.00</div>
                     <div class="quantity-control">
                         <button onclick="changeQty(this,-1)">-</button>
                         <span>1</span>
@@ -450,7 +455,7 @@
                 <div class="card-content">
                     <h3>Doce Fino</h3>
                     <p>Geléia de Morango</p>
-                    <div class="price">R$ 3.00</div>
+                    <div class="price">R$ 2.00</div>
                     <div class="quantity-control">
                         <button onclick="changeQty(this,-1)">-</button>
                         <span>1</span>
@@ -466,7 +471,7 @@
                 <div class="card-content">
                     <h3>Doce Fino</h3>
                     <p>Cereja</p>
-                    <div class="price">R$ 3.00</div>
+                    <div class="price">R$ 2.00</div>
                     <div class="quantity-control">
                         <button onclick="changeQty(this,-1)">-</button>
                         <span>1</span>
@@ -482,7 +487,7 @@
                 <div class="card-content">
                     <h3>Doce Fino</h3>
                     <p>Ninho com Nutella</p>
-                    <div class="price">R$ 3.00</div>
+                    <div class="price">R$ 2.00</div>
                     <div class="quantity-control">
                         <button onclick="changeQty(this,-1)">-</button>
                         <span>1</span>
@@ -505,7 +510,7 @@
                         <span>1</span>
                         <button onclick="changeQty(this,1)">+</button>
                     </div>
-                    <button class="btn" onclick="addToCart('Palha Italiana - Brigadeiro clássico de chocolate com biscoito maisena.',2,this)">Adicionar ao
+                    <button class="btn" onclick="addToCart('Palha Italiana - Brigadeiro clássico de chocolate com biscoito maisena.',3,this)">Adicionar ao
                         Carrinho</button>
                 </div>
             </div>
@@ -522,7 +527,122 @@
                         <span>1</span>
                         <button onclick="changeQty(this,1)">+</button>
                     </div>
-                    <button class="btn" onclick="addToCart('Palha Italiana - Leite Ninho: Brigadeiro branco com leite em pó.',2,this)">Adicionar ao
+                    <button class="btn" onclick="addToCart('Palha Italiana - Leite Ninho: Brigadeiro branco com leite em pó.',3,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+
+            <div class="card" data-category="trufas">
+                <img src="img/trufa-chocolateleite.jpg">
+                <div class="card-content">
+                    <h3>Trufa</h3>
+                    <p>Chocolate ao Leite.</p>
+                    <div class="price">R$ 2.00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Trufa: Chocolate ao Leite.',2,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="trufas">
+                <img src="img/bombom-recheio-maracuja.jpg">
+                <div class="card-content">
+                    <h3>Trufa</h3>
+                    <p>Maracujá.</p>
+                    <div class="price">R$ 2.00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Trufa: Maracujá.',2,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="trufas">
+                <img src="img/trufamorangoninho.jpg">
+                <div class="card-content">
+                    <h3>Trufa</h3>
+                    <p>Morango com Leite Ninho.</p>
+                    <div class="price">R$ 2.00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Trufa: Morango com Leite Ninho.',2,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+
+            <div class="card" data-category="trufas">
+                <img src="img/trufaprestigio.jpg">
+                <div class="card-content">
+                    <h3>Trufa</h3>
+                    <p>Prestígio.</p>
+                    <div class="price">R$ 2.00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Trufa: Prestígio.',2,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="trufas">
+                <img src="img/copodafelicidade.webp">
+                <div class="card-content">
+                    <h3>Copo da Felicidade</h3>
+                    <p>Ninho com Nutella, Ninho com morango, sensação, brownie, Ferrero, maracujá e paçoca, montados em copos de 200ml a 500ml.</p>
+                    <div class="price">R$ 8.00 - R$ 15.00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Trufa: gostaria de encomendar copo da felicidade.',2,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+
+            <div class="card" data-category="brownie">
+                <img src="img/browniers.webp">
+                <div class="card-content">
+                    <h3>Brownies Recheados</h3>
+                    <p>Doce de Leite, Brigadeiro, Ninho com Nutella, Prestígio/Beijinho e Caramelo Salgado.</p>
+                    <div class="price">R$ 3,50 - R$ 15,00</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Brownies: gostaria de encomendar brownie.',3.50,this)">Adicionar ao
+                        Carrinho</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="bemcasado">
+                <img src="img/bemcasado.webp">
+                <div class="card-content">
+                    <h3>Bem Casado</h3>
+                    <p>Diversos sabores.</p>
+                    <div class="price">R$ 2,50</div>
+                    <div class="quantity-control">
+                        <button onclick="changeQty(this,-1)">-</button>
+                        <span>1</span>
+                        <button onclick="changeQty(this,1)">+</button>
+                    </div>
+                    <button class="btn" onclick="addToCart('Bem casado.',2.50,this)">Adicionar ao
                         Carrinho</button>
                 </div>
             </div>
@@ -630,6 +750,157 @@
             window.open(`https://wa.me/5583998023549?text=${message}`, "_blank");
         }
     </script>
+
+<!-- ===== MODAL CARDÁPIO PÁSCOA ===== -->
+<style>
+    .easter-modal {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.6);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+    }
+
+    .easter-modal.active {
+        display: flex;
+    }
+
+    .easter-content {
+        background: white;
+        width: 90%;
+        max-width: 550px;
+        border-radius: 15px;
+        overflow: hidden;
+        text-align: center;
+        animation: fadeIn 0.4s ease-in-out;
+        position: relative;
+    }
+
+    .easter-content img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+    }
+
+    .easter-text {
+        padding: 25px;
+    }
+
+    .easter-text h2 {
+        font-family: 'Playfair Display', serif;
+        margin-bottom: 10px;
+        color: #4b2e2e;
+    }
+
+    .easter-text p {
+        font-size: 14px;
+        margin-bottom: 20px;
+        opacity: 0.8;
+    }
+
+    .easter-btn {
+        background: #25D366;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        width: 100%;
+        transition: 0.3s;
+    }
+
+    .easter-btn:hover {
+        background: #1ebe5d;
+    }
+
+    .close-easter {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        font-size: 20px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #4b2e2e;
+    }
+
+    .easter-fixed-btn {
+        position: fixed;
+        bottom: 90px;
+        right: 20px;
+        background: #4b2e2e;
+        color: white;
+        border: none;
+        padding: 14px 18px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        z-index: 1500;
+        transition: 0.3s;
+    }
+
+    .easter-fixed-btn:hover {
+        background: #6d3f3f;
+        transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    @media(max-width:500px){
+        .easter-fixed-btn{
+            width: calc(100% - 40px);
+            right: 20px;
+            bottom: 80px;
+            border-radius: 10px;
+        }
+    }
+</style>
+
+<!-- BOTÃO FIXO -->
+<button class="easter-fixed-btn" onclick="openEasterModal()">
+🐰 Faça agora seu pedido de Páscoa
+</button>
+
+<!-- MODAL -->
+<div class="easter-modal" id="easterModal">
+    <div class="easter-content">
+        <span class="close-easter" onclick="closeEasterModal()">×</span>
+        <img src="img/ovosdepascoa.png" alt="Ovos de Páscoa">
+        <div class="easter-text">
+            <h2>Cardápio Especial de Páscoa</h2>
+            <p>
+                Ovos artesanais recheados, sabores exclusivos e produção limitada!  
+                Escolha seu favorito e garanta sua encomenda.
+            </p>
+            <button class="easter-btn"
+                onclick="window.open('https://wa.me/5583998023549?text=Olá! Gostaria de receber o cardápio de Ovos de Páscoa.','_blank')">
+                Fazer pedido pelo WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openEasterModal() {
+        document.getElementById("easterModal").classList.add("active");
+    }
+
+    function closeEasterModal() {
+        document.getElementById("easterModal").classList.remove("active");
+    }
+
+    window.addEventListener("load", function() {
+        openEasterModal();
+    });
+</script>
+
+
 
 </body>
 
